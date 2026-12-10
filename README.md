@@ -1,6 +1,6 @@
 # Glowline Theme
 
-The Home Assistant theme for [Glowline](https://github.com/NathanBland/glowline):
+The Home Assistant theme for [Glowline](https://github.com/NathanBland/glowline-dashboard):
 a warm, low-contrast backdrop with light and dark modes, rounded borderless
 cards and Inter (or your system font).
 
