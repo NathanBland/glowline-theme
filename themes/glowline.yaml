@@ -1,0 +1,65 @@
+# Glowline: a warm, low-contrast backdrop that lets the Glowline cards glow.
+# Pick it under your profile and leave Mode on Auto to follow the device.
+Glowline:
+  # Shared
+  primary-color: "#3396ff"
+  accent-color: "#7ee7ff"
+  paper-item-icon-active-color: "#ffd28a"
+  state-icon-active-color: "#ffd28a"
+  ha-card-border-radius: "10.4px"
+  ha-card-border-width: "0px"
+  ha-card-box-shadow: "none"
+  ha-dialog-border-radius: "16px"
+  primary-font-family: "'Inter Variable', Inter, system-ui, -apple-system, 'SF Pro Text', Roboto, sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+  mdc-typography-font-family: "var(--primary-font-family)"
+  lovelace-background: >-
+    radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, #9a8670 34%, transparent), transparent 60%),
+    radial-gradient(90% 70% at 0% 100%, color-mix(in srgb, #7a6a58 22%, transparent), transparent 60%)
+    fixed,
+    color-mix(in srgb, var(--primary-background-color) 90%, #6b5a48)
+  modes:
+    dark:
+      primary-background-color: "#15120f"
+      secondary-background-color: "#1d1915"
+      card-background-color: "#1f1b17"
+      ha-card-background: "var(--card-background-color)"
+      primary-text-color: "#f3eee8"
+      secondary-text-color: "#b8ada0"
+      disabled-text-color: "#7a7066"
+      divider-color: "rgba(243, 238, 232, 0.08)"
+      app-header-background-color: "#15120f"
+      app-header-text-color: "#f3eee8"
+      sidebar-background-color: "#15120f"
+      sidebar-text-color: "#d9d1c7"
+      sidebar-icon-color: "#b8ada0"
+      sidebar-selected-text-color: "#f3eee8"
+      sidebar-selected-icon-color: "#7ee7ff"
+      input-fill-color: "rgba(243, 238, 232, 0.06)"
+      switch-checked-color: "#7dffbc"
+      success-color: "#7dffbc"
+      warning-color: "#ffd28a"
+      error-color: "#ff9b9b"
+      info-color: "#7ee7ff"
+    light:
+      primary-background-color: "#f4efe8"
+      secondary-background-color: "#ebe4da"
+      card-background-color: "#fbf8f4"
+      ha-card-background: "var(--card-background-color)"
+      primary-text-color: "#2a241e"
+      secondary-text-color: "#6d6257"
+      disabled-text-color: "#a89d91"
+      divider-color: "rgba(42, 36, 30, 0.1)"
+      app-header-background-color: "#f4efe8"
+      app-header-text-color: "#2a241e"
+      sidebar-background-color: "#efe9e1"
+      sidebar-text-color: "#3d352d"
+      sidebar-icon-color: "#6d6257"
+      sidebar-selected-text-color: "#2a241e"
+      sidebar-selected-icon-color: "#3396ff"
+      input-fill-color: "rgba(42, 36, 30, 0.05)"
+      switch-checked-color: "#1f9d63"
+      success-color: "#1f9d63"
+      warning-color: "#b7791f"
+      error-color: "#c53030"
+      info-color: "#0e7490"

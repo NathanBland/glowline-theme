@@ -1,0 +1,31 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Theme and sanitize checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan history for secrets (gitleaks)
+        run: >-
+          docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.30.1
+          git /repo --config /repo/.gitleaks.toml --redact --no-banner
+      - name: Check for setup-specific values
+        run: python3 scripts/check_sanitized.py
+        env:
+          SANITIZE_DENYLIST: ${{ secrets.SANITIZE_DENYLIST }}
+      - name: Theme parses and has light and dark modes
+        run: >-
+          python3 -c "import yaml; t = yaml.safe_load(open('themes/glowline.yaml'))['Glowline'];
+          assert {'light', 'dark'} <= set(t['modes']), 'missing modes'; print('ok')"

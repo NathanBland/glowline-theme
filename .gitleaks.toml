@@ -1,0 +1,3 @@
+# gitleaks (secret scan in CI). Default rules.
+[extend]
+useDefault = true
