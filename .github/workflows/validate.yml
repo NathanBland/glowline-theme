@@ -13,6 +13,8 @@ permissions:
 
 jobs:
   hacs:
+    # The HACS action only validates public repositories.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
