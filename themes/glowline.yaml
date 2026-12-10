@@ -13,6 +13,10 @@ Glowline:
   primary-font-family: "'Inter Variable', Inter, system-ui, -apple-system, 'SF Pro Text', Roboto, sans-serif"
   paper-font-common-base_-_font-family: "var(--primary-font-family)"
   mdc-typography-font-family: "var(--primary-font-family)"
+  # Section headings (the native heading card), as on the reference dashboard.
+  ha-heading-card-title-font-size: "24px"
+  ha-heading-card-title-font-weight: "600"
+  ha-heading-card-title-color: "color-mix(in srgb, var(--primary-text-color) 80%, transparent)"
   lovelace-background: >-
     radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, #9a8670 34%, transparent), transparent 60%),
     radial-gradient(90% 70% at 0% 100%, color-mix(in srgb, #7a6a58 22%, transparent), transparent 60%)
