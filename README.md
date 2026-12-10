@@ -7,16 +7,29 @@ cards and Inter (or your system font).
 The Glowline cards work with any theme, because they take their colors from
 it. This theme is the one they were designed on.
 
+![The Glowline dashboard on this theme, dark mode](docs/screenshots/home-dark.png)
+
+<details>
+<summary>Light mode</summary>
+
+![The Glowline dashboard on this theme, light mode](docs/screenshots/home-light.png)
+
+</details>
+
+Screenshots show the [Glowline dashboard](https://github.com/NathanBland/glowline-dashboard)
+with a made-up home.
+
 ## Install
 
 ### HACS (custom repository)
 
+[![Open your Home Assistant instance and add this repository to HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=NathanBland&repository=glowline-theme&category=theme)
+
+Or by hand:
+
 1. In HACS, open the menu (⋮) → **Custom repositories**, add
    `https://github.com/NathanBland/glowline-theme` with the type **Theme**.
 2. Find **Glowline Theme** and download it.
-
-> HACS can only download from repositories it can see. While this repository
-> is private, use the manual install.
 
 ### Manual
 
