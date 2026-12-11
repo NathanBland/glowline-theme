@@ -16,11 +16,13 @@ Glowline:
   ha-heading-card-title-font-size: "24px"
   ha-heading-card-title-font-weight: "600"
   ha-heading-card-title-color: "color-mix(in srgb, var(--primary-text-color) 80%, transparent)"
+  # "fixed" must stand alone as the last word: HA looks for that exact word to
+  # pin the background to the screen. Without it the gradient becomes a layer
+  # the full height of the page, which is slow to scroll on phones.
   lovelace-background: >-
     radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, #9a8670 34%, transparent), transparent 60%),
-    radial-gradient(90% 70% at 0% 100%, color-mix(in srgb, #7a6a58 22%, transparent), transparent 60%)
-    fixed,
-    color-mix(in srgb, var(--primary-background-color) 90%, #6b5a48)
+    radial-gradient(90% 70% at 0% 100%, color-mix(in srgb, #7a6a58 22%, transparent), transparent 60%),
+    color-mix(in srgb, var(--primary-background-color) 90%, #6b5a48) fixed
   modes:
     dark:
       primary-background-color: "#15120f"
