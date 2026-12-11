@@ -28,4 +28,7 @@ jobs:
       - name: Theme parses and has light and dark modes
         run: >-
           python3 -c "import yaml; t = yaml.safe_load(open('themes/glowline.yaml'))['Glowline'];
-          assert {'light', 'dark'} <= set(t['modes']), 'missing modes'; print('ok')"
+          assert {'light', 'dark'} <= set(t['modes']), 'missing modes';
+          vals = [(k, v) for k, v in t.items() if k != 'modes'] + [(k, v) for m in t['modes'].values() for k, v in m.items()];
+          bad = [k for k, v in vals if not isinstance(v, str) or not v.strip()];
+          assert not bad, f'values must be quoted strings: {bad}'; print('ok')"

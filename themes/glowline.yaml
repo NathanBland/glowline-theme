@@ -4,15 +4,14 @@ Glowline:
   # Shared
   primary-color: "#3396ff"
   accent-color: "#7ee7ff"
-  paper-item-icon-active-color: "#ffd28a"
-  state-icon-active-color: "#ffd28a"
   ha-card-border-radius: "10.4px"
   ha-card-border-width: "0px"
   ha-card-box-shadow: "none"
   ha-dialog-border-radius: "16px"
-  primary-font-family: "'Inter Variable', Inter, system-ui, -apple-system, 'SF Pro Text', Roboto, sans-serif"
-  paper-font-common-base_-_font-family: "var(--primary-font-family)"
-  mdc-typography-font-family: "var(--primary-font-family)"
+  # Home Assistant's typography tokens; headings follow the body font.
+  ha-font-family-body: "'Inter Variable', Inter, system-ui, -apple-system, 'SF Pro Text', Roboto, Noto, sans-serif"
+  # For custom cards that still read the older variable.
+  primary-font-family: "var(--ha-font-family-body)"
   # Section headings (the native heading card), as on the reference dashboard.
   ha-heading-card-title-font-size: "24px"
   ha-heading-card-title-font-weight: "600"
