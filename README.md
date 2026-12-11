@@ -27,8 +27,8 @@ with a made-up home.
 - Home Assistant 2025.5 or newer.
 - A browser that supports `color-mix()`: Chrome or Edge 111+, Safari 16.4+
   (iOS 16.4+), Firefox 113+. The Companion apps follow the system web view.
-- `configuration.yaml` must load themes (see [Manual](#manual)); HACS
-  installs into `/config/themes/` but does not turn theme loading on.
+- `configuration.yaml` must load themes (see [Manual](#manual)); the Marketplace
+  (HACS) installs into `/config/themes/` but does not turn theme loading on.
 - Optional: the [Inter](https://github.com/rsms/inter) font. The theme asks for Inter
   first and falls back to your system font; it does not download the font.
 - This theme does not install the cards. For the dashboard, install
@@ -36,13 +36,13 @@ with a made-up home.
 
 ## Install
 
-### HACS (custom repository)
+### Marketplace (HACS custom repository)
 
-[![Open your Home Assistant instance and add this repository to HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=NathanBland&repository=glowline-theme&category=theme)
+[![Open your Home Assistant instance and add this repository to the Marketplace (HACS).](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=NathanBland&repository=glowline-theme&category=theme)
 
 Or by hand:
 
-1. In HACS, open the menu (⋮) → **Custom repositories**, add
+1. In the Marketplace (HACS), open the menu (⋮) → **Custom repositories**, add
    `https://github.com/NathanBland/glowline-theme` with the type **Theme**.
 2. Find **Glowline Theme** and download it. While it is in beta, turn on
    **Show beta versions** in the download dialog.
