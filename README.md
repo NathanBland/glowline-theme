@@ -19,6 +19,21 @@ it. This theme is the one they were designed on.
 Screenshots show the [Glowline dashboard](https://github.com/NathanBland/glowline-dashboard)
 with a made-up home.
 
+> **Beta.** Glowline is in beta; please report problems in
+> [Issues](https://github.com/NathanBland/glowline-theme/issues).
+
+## Requirements
+
+- Home Assistant 2025.5 or newer.
+- A browser that supports `color-mix()`: Chrome or Edge 111+, Safari 16.4+
+  (iOS 16.4+), Firefox 113+. The Companion apps follow the system web view.
+- `configuration.yaml` must load themes (see [Manual](#manual)); HACS
+  installs into `/config/themes/` but does not turn theme loading on.
+- Optional: the [Inter](https://github.com/rsms/inter) font. The theme asks for Inter
+  first and falls back to your system font; it does not download the font.
+- This theme does not install the cards. For the dashboard, install
+  [Glowline](https://github.com/NathanBland/glowline-dashboard) too.
+
 ## Install
 
 ### HACS (custom repository)
@@ -29,7 +44,9 @@ Or by hand:
 
 1. In HACS, open the menu (⋮) → **Custom repositories**, add
    `https://github.com/NathanBland/glowline-theme` with the type **Theme**.
-2. Find **Glowline Theme** and download it.
+2. Find **Glowline Theme** and download it. While it is in beta, turn on
+   **Show beta versions** in the download dialog.
+3. Make sure `configuration.yaml` loads themes, as below, then restart once.
 
 ### Manual
 
@@ -49,10 +66,12 @@ frontend:
 
 To use it for one dashboard only, set `theme: Glowline` on its views.
 
-## Requirements
+## Troubleshooting
 
-Home Assistant 2025.5 or newer, and a browser that supports `color-mix()`:
-Chrome or Edge 111+, Safari 16.4+, Firefox 113+.
+- **Glowline isn't in the theme list:** check that `configuration.yaml` has
+  the `frontend: themes:` line, restart, then run `frontend.reload_themes`.
+- **The font looks different from the screenshots:** Inter isn't installed on
+  that device, so your system font is used. That's expected.
 
 ## License
 
